@@ -10,5 +10,4 @@ venv/
 .vscode/
 
 # Dataset files
-lagos_pm25_recent.csv
 high_pm25_readings.csv
