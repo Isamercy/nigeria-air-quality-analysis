@@ -100,3 +100,7 @@ GitHub: "@Isamercy" (https://github.com/Isamercy)
 
 ### Monthly Average PM2.5
 ![Monthly PM2.5 Analysis](monthly_pm25_analysis.png)
+
+## Project Status
+Dataset uploaded and analysis script tested successfully.
+
